@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Advanced Styling & JavaScript</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>Advanced Styling & JavaScript</h1>
+</header>
+
+<section class="carousel">
+    <h2>Image Carousel</h2>
+    <img id="carouselImage" src="https://picsum.photos/id/1015/600/300">
+    <div class="buttons">
+        <button onclick="prevImage()">Prev</button>
+        <button onclick="nextImage()">Next</button>
+    </div>
+</section>
+
+<section class="api-section">
+    <h2>Random Joke Generator 😂</h2>
+    <button onclick="getJoke()">Get Joke</button>
+    <p id="jokeText"></p>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
