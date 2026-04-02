@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Understanding JavaScript Functions - MyBlog</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="container">
+                <a href="../index.html" class="logo">📝 MyBlog</a>
+                <ul class="nav-menu">
+                    <li><a href="../index.html">Home</a></li>
+                    <li><a href="../about.html">About</a></li>
+                    <li><a href="../contact.html">Contact</a></li>
+                </ul>
+                <div class="hamburger">☰</div>
+            </div>
+        </nav>
+    </header>
+
+    <article class="post-full">
+        <h1>Understanding JavaScript Functions</h1>
+        <div class="post-meta">Published on March 10, 2024 | Category: JavaScript</div>
+        
+        <img src="../images/blog3.jpg" alt="JavaScript functions" loading="lazy">
+        
+        <p>Functions are one of the most important concepts in JavaScript. They allow you to reuse code and organize your programs better.</p>
+        
+        <h2>What is a Function?</h2>
+        <p>A function is a block of code that performs a specific task. You define it once and use it many times.</p>
+        
+        <h2>Function Declaration</h2>
+        <p>function greet() {<br>
+        &nbsp;&nbsp;&nbsp;&nbsp;console.log('Hello!');<br>
+        }</p>
+        
+        <h2>Function Expression</h2>
+        <p>const greet = function() {<br>
+        &nbsp;&nbsp;&nbsp;&nbsp;console.log('Hello!');<br>
+        };</p>
+        
+        <h2>Arrow Functions (Modern)</h2>
+        <p>const greet = () => console.log('Hello!');</p>
+        
+        <h2>Parameters and Arguments</h2>
+        <p>function greet(name) {<br>
+        &nbsp;&nbsp;&nbsp;&nbsp;console.log('Hello, ' + name);<br>
+        }<br><br>
+        greet('John'); // Output: Hello, John</p>
+        
+        <h2>Return Values</h2>
+        <p>function add(a, b) {<br>
+        &nbsp;&nbsp;&nbsp;&nbsp;return a + b;<br>
+        }<br><br>
+        let sum = add(5, 3); // sum = 8</p>
+        
+        <h2>Why Use Functions?</h2>
+        <p>1. Reusability - Write once, use many times<br>
+        2. Organization - Break code into smaller parts<br>
+        3. Testing - Test each function separately<br>
+        4. Readability - Code is easier to understand</p>
+    </article>
+
+    <section class="comments-section">
+        <h3>Comments</h3>
+        <div id="comments-container"></div>
+        
+        <div class="comment-form">
+            <h4>Leave a Comment</h4>
+            <form onsubmit="event.preventDefault(); addComment(3)">
+                <div class="form-group">
+                    <input type="text" id="comment-name" placeholder="Your name" required>
+                </div>
+                <div class="form-group">
+                    <textarea id="comment-text" placeholder="Your comment" required></textarea>
+                </div>
+                <button type="submit" class="btn">Post Comment</button>
+            </form>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2024 MyBlog. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="../script.js"></script>
+</body>
+</html>

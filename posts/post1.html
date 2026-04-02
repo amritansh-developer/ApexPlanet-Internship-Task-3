@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Getting Started with Web Development - MyBlog</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="container">
+                <a href="../index.html" class="logo">📝 MyBlog</a>
+                <ul class="nav-menu">
+                    <li><a href="../index.html">Home</a></li>
+                    <li><a href="../about.html">About</a></li>
+                    <li><a href="../contact.html">Contact</a></li>
+                </ul>
+                <div class="hamburger">☰</div>
+            </div>
+        </nav>
+    </header>
+
+    <article class="post-full">
+        <h1>Getting Started with Web Development</h1>
+        <div class="post-meta">Published on March 15, 2024 | Category: Programming</div>
+        
+        <img src="../images/blog1.jpg" alt="Web development" loading="lazy">
+        
+        <p>Web development is an exciting field that allows you to create websites and applications for the internet. Whether you want to build personal projects or start a career, learning web development is a great choice.</p>
+        
+        <h2>HTML - The Structure</h2>
+        <p>HTML (HyperText Markup Language) is the foundation of every website. It provides the structure and content. Think of it as the skeleton of a webpage. You use tags to define headings, paragraphs, images, links, and more.</p>
+        
+        <h2>CSS - The Styling</h2>
+        <p>CSS (Cascading Style Sheets) makes websites look good. It controls colors, fonts, layouts, and responsiveness. With CSS, you can create beautiful designs that work on mobile and desktop.</p>
+        
+        <h2>JavaScript - The Behavior</h2>
+        <p>JavaScript adds interactivity to websites. It handles button clicks, form submissions, animations, and dynamic content. JavaScript is what makes websites feel alive and responsive to user actions.</p>
+        
+        <h2>Getting Started Tips</h2>
+        <p>1. Start with HTML and CSS first<br>
+        2. Build small projects to practice<br>
+        3. Use online resources like MDN and W3Schools<br>
+        4. Join coding communities for help<br>
+        5. Practice coding every day</p>
+    </article>
+
+    <section class="comments-section">
+        <h3>Comments</h3>
+        <div id="comments-container"></div>
+        
+        <div class="comment-form">
+            <h4>Leave a Comment</h4>
+            <form onsubmit="event.preventDefault(); addComment(1)">
+                <div class="form-group">
+                    <input type="text" id="comment-name" placeholder="Your name" required>
+                </div>
+                <div class="form-group">
+                    <textarea id="comment-text" placeholder="Your comment" required></textarea>
+                </div>
+                <button type="submit" class="btn">Post Comment</button>
+            </form>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2024 MyBlog. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="../script.js"></script>
+</body>
+</html>

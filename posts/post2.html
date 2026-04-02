@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>10 Tips for Better Code - MyBlog</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="container">
+                <a href="../index.html" class="logo">📝 MyBlog</a>
+                <ul class="nav-menu">
+                    <li><a href="../index.html">Home</a></li>
+                    <li><a href="../about.html">About</a></li>
+                    <li><a href="../contact.html">Contact</a></li>
+                </ul>
+                <div class="hamburger">☰</div>
+            </div>
+        </nav>
+    </header>
+
+    <article class="post-full">
+        <h1>10 Tips for Better Code</h1>
+        <div class="post-meta">Published on March 12, 2024 | Category: Tips</div>
+        
+        <img src="../images/blog2.jpg" alt="Coding tips" loading="lazy">
+        
+        <p>Writing clean, maintainable code is an important skill for any developer. Here are 10 tips that will help you write better code.</p>
+        
+        <h2>1. Use Meaningful Names</h2>
+        <p>Variables and functions should have names that describe what they do. Instead of 'x', use 'userAge' or 'totalPrice'.</p>
+        
+        <h2>2. Keep Functions Small</h2>
+        <p>Each function should do one thing well. If a function is getting too long, break it into smaller functions.</p>
+        
+        <h2>3. Comment Your Code</h2>
+        <p>Write comments explaining why you did something, not what you did. The code shows what, comments explain why.</p>
+        
+        <h2>4. Use Consistent Formatting</h2>
+        <p>Pick a style and stick to it. Use consistent indentation, spacing, and bracket placement.</p>
+        
+        <h2>5. Test Your Code</h2>
+        <p>Always test your code with different inputs. Make sure it works correctly in all situations.</p>
+        
+        <h2>6. Learn Version Control</h2>
+        <p>Git helps you track changes and collaborate with others. It's an essential skill for developers.</p>
+        
+        <h2>7. Don't Repeat Yourself</h2>
+        <p>If you write the same code twice, create a function or loop instead.</p>
+        
+        <h2>8. Handle Errors</h2>
+        <p>Always handle errors gracefully. Your code should fail nicely, not crash.</p>
+        
+        <h2>9. Optimize Later</h2>
+        <p>First make it work, then make it fast. Don't optimize too early.</p>
+        
+        <h2>10. Keep Learning</h2>
+        <p>Technology changes fast. Keep learning new things and improving your skills.</p>
+    </article>
+
+    <section class="comments-section">
+        <h3>Comments</h3>
+        <div id="comments-container"></div>
+        
+        <div class="comment-form">
+            <h4>Leave a Comment</h4>
+            <form onsubmit="event.preventDefault(); addComment(2)">
+                <div class="form-group">
+                    <input type="text" id="comment-name" placeholder="Your name" required>
+                </div>
+                <div class="form-group">
+                    <textarea id="comment-text" placeholder="Your comment" required></textarea>
+                </div>
+                <button type="submit" class="btn">Post Comment</button>
+            </form>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2024 MyBlog. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="../script.js"></script>
+</body>
+</html>
